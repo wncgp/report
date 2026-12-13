@@ -205,21 +205,16 @@
         const ALBUMS = [
             
             { title: "旅行", folder: "travel2",  description: "出去玩" },
-            { title: "有趣的事情", folder: "intresting",    description: "沙小" },
+            { title: "沙小", folder: "intresting",    description: "沙小" },
             { title: "我的收藏", folder: "treasure",    description: "我的收藏" },
             { title: "我的作品", folder: "artwork",    description: "我的作品" },
-            { title: "爬山選修課", folder: "hike",    description: "玩玩玩玩玩" },
-            
-            
-            
-            
-            
+            { title: "爬山選修課", folder: "hike",    description: "玩玩玩玩玩" },         
             { title: "其他精彩", folder: "other",   description: "其他想分享的照片" }
         ];
 
         // 降低請求量：最多 15 張；缺 1 張就停止往後找
         const MAX = 30;
-        const EXTS = ["jpg", "jpeg", "png", "webp", "gif"];
+        const EXTS = ["jpg", "jpeg", "png", "webp", "gif", "mp4"];
 
         // 快取：避免重複探測
         const cache = {};
